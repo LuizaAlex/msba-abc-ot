@@ -237,11 +237,6 @@ Each run writes `results/<run>/modbuswin/run_<strategy>_<seed>.json` (curves, at
 
 ## 10. Citation, license, contact
 
-If you use this code, please cite the manuscript (under review at *Applied Soft Computing*) and the dataset papers listed on the CIC pages above.
+If you use this code, please cite the dataset papers listed on the CIC pages above.
 
-```
-[AUTHORS]. MSBA-ABC: [TITLE]. Applied Soft Computing (under review). Code: [REPOSITORY_URL], version [TAG].
-```
 
-License: [add a LICENSE file before making the repository public].
-Contact: [corresponding author and e-mail].
