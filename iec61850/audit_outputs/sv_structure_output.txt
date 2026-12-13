@@ -1,0 +1,468 @@
+==============================================================================
+attack/DoS/SV/SV_DoS_SV.csv rows: 2847752
+timestamp type: datetime-string | first: 2035-05-04T17:35:03.195228000Z | last: 2035-05-04T17:38:02.179493000Z
+time span (s): 178.98 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 1423877, '9934e215790d7a29': 1423875}
+  stream 6f2720696b609d80: median gap 381 us (~2625 pkt/s)
+  stream 9934e215790d7a29: median gap 379 us (~2638 pkt/s)
+  Attack-DoS: 384834 contiguous runs in file order | duration s: median 0.00, min 0.00, max 0.33 | packets per run median 2
+  attack share per 10 s bin: min 0.00 max 0.39 | bins with any attack: 8 of 18
+  frame_length by label:
+label         Attack-DoS   benign
+    frame_length                     
+    120               348743  1075132
+    132               348744  1075133
+  confRev by label:
+label       Attack-DoS   benign
+    confRev                        
+    1327016479      348744  1075133
+    1342944651      348743  1075132
+  smpSynch by label:
+label     Attack-DoS   benign
+    smpSynch                     
+    2             697487  2150265
+  I_a by label:
+                   mean          std      min      max
+    label                                             
+    Attack-DoS  270.988   999911.181 -1415007  1415000
+    benign      -22.370  1000225.293 -1415007  1415000
+  V_a by label:
+                    mean          std      min      max
+    label                                              
+    Attack-DoS  1716.704  6323896.501 -8943561  8943559
+    benign      -125.790  6319225.125 -8943561  8943559
+  rows sharing (stream, smpCnt, time): 708
+==============================================================================
+attack/FDI_Voltage_Current/SV/SV_Voltage_Current_SV.csv rows: 1294808
+timestamp type: datetime-string | first: 2035-05-04T19:19:43.771199000Z | last: 2035-05-04T19:21:42.427179000Z
+time span (s): 118.66 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 647404, '9934e215790d7a29': 647404}
+  stream 6f2720696b609d80: median gap 393 us (~2545 pkt/s)
+  stream 9934e215790d7a29: median gap 392 us (~2551 pkt/s)
+  Attack-FDI-Voltage-Current: 53623 contiguous runs in file order | duration s: median 0.00, min 0.00, max 0.83 | packets per run median 2
+  attack share per 10 s bin: min 0.00 max 0.38 | bins with any attack: 2 of 12
+  frame_length by label:
+label         Attack-FDI-Voltage-Current  benign
+    frame_length                                    
+    120                                53849  593555
+    132                                53849  593555
+  confRev by label:
+label       Attack-FDI-Voltage-Current  benign
+    confRev                                       
+    1327016479                       53849  593555
+    1342944651                       53849  593555
+  smpSynch by label:
+label     Attack-FDI-Voltage-Current   benign
+    smpSynch                                     
+    2                             107698  1187110
+  I_a by label:
+                                    mean         std      min      max
+    label                                                             
+    Attack-FDI-Voltage-Current  1005.178  962275.372 -1414002  1414000
+    benign                       -38.935  970008.401 -1414002  1414000
+  V_a by label:
+                                    mean          std      min      max
+    label                                                              
+    Attack-FDI-Voltage-Current  4487.994  5939342.698 -8943561  8943559
+    benign                       -96.776  6018968.107 -8943561  8943559
+  rows sharing (stream, smpCnt, time): 88
+==============================================================================
+attack/FDI_smpSynch/SV/SV_smpSynch_SV.csv rows: 1469260
+timestamp type: datetime-string | first: 2035-05-04T19:06:35.862831000Z | last: 2035-05-04T19:08:33.733215000Z
+time span (s): 117.87 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 734630, '9934e215790d7a29': 734630}
+  stream 6f2720696b609d80: median gap 392 us (~2551 pkt/s)
+  stream 9934e215790d7a29: median gap 391 us (~2558 pkt/s)
+  Attack-FDI-smpSynch: 183460 contiguous runs in file order | duration s: median 0.00, min 0.00, max 0.00 | packets per run median 2
+  attack share per 10 s bin: min 0.00 max 0.50 | bins with any attack: 4 of 12
+  frame_length by label:
+label         Attack-FDI-smpSynch  benign
+    frame_length                             
+    120                        168847  565783
+    132                        168847  565783
+  confRev by label:
+label       Attack-FDI-smpSynch  benign
+    confRev                                
+    1327016479               168847  565783
+    1342944651               168847  565783
+  smpSynch by label:
+label     Attack-FDI-smpSynch   benign
+    smpSynch                              
+    0                      337694        0
+    2                           0  1131566
+  I_a by label:
+                            mean          std      min      max
+    label                                                      
+    Attack-FDI-smpSynch  196.266  1000539.632 -1415007  1415000
+    benign                38.924   999883.361 -1414002  1414000
+  V_a by label:
+                             mean          std      min      max
+    label                                                       
+    Attack-FDI-smpSynch  1263.223  6314361.420 -8930001  8930006
+    benign                251.663  6324266.865 -8943561  8943559
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+attack/Replay/SV/SV_Replay_SV.csv rows: 1526336
+timestamp type: datetime-string | first: 2035-05-04T20:10:47.620680000Z | last: 2035-05-04T20:12:34.205091000Z
+time span (s): 106.58 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 763169, '9934e215790d7a29': 763167}
+  stream 6f2720696b609d80: median gap 390 us (~2565 pkt/s)
+  stream 9934e215790d7a29: median gap 388 us (~2578 pkt/s)
+  Attack-Replay: 273319 contiguous runs in file order | duration s: median 0.00, min 0.00, max 0.00 | packets per run median 2
+  attack share per 10 s bin: min 0.00 max 0.50 | bins with any attack: 7 of 11
+  frame_length by label:
+label         Attack-Replay  benign
+    frame_length                       
+    120                  251558  511609
+    132                  251559  511610
+  confRev by label:
+label       Attack-Replay  benign
+    confRev                          
+    1327016479         251559  511610
+    1342944651         251558  511609
+  smpSynch by label:
+label     Attack-Replay   benign
+    smpSynch                        
+    2                503117  1023219
+  I_a by label:
+                    mean         std      min      max
+    label                                             
+    Attack-Replay  0.589  999877.880 -1413471  1413469
+    benign        -3.192  999872.029 -1414002  1414000
+  V_a by label:
+                     mean          std      min      max
+    label                                               
+    Attack-Replay   9.596  6324232.273 -8940208  8940205
+    benign        -14.723  6324195.191 -8943561  8943559
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/SEL-27.csv rows: 295347
+timestamp type: datetime-string | first: 2035-04-16T19:41:23.714488000Z | last: 2035-04-16T19:41:54.479535000Z
+time span (s): 30.77 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 147674, '9934e215790d7a29': 147673}
+  stream 6f2720696b609d80: median gap 394 us (~2537 pkt/s)
+  stream 9934e215790d7a29: median gap 394 us (~2539 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 10.26, min 10.26, max 10.26 | packets per run median 98458
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 4
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120            98444  49229
+    132            98445  49229
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479   98445  49229
+    1342944651   98444  49229
+  smpSynch by label:
+label     benign  event
+    smpSynch               
+    2         196889  98458
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -360.417  999860.160 -1413101  1413098
+    event     1.666     522.672        0   164004
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -2283.420  6349965.716 -8974392  8974388
+    event      7.214     2263.470        0   710232
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/SEL-50.csv rows: 302603
+timestamp type: datetime-string | first: 2035-04-16T19:25:13.785533000Z | last: 2035-04-16T19:25:45.306048000Z
+time span (s): 31.52 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 151302, '9934e215790d7a29': 151301}
+  stream 6f2720696b609d80: median gap 394 us (~2537 pkt/s)
+  stream 9934e215790d7a29: median gap 394 us (~2539 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 8.76, min 8.76, max 8.76 | packets per run median 84094
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 4
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120           109254  42047
+    132           109255  42047
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479  109255  42047
+    1342944651  109254  42047
+  smpSynch by label:
+label     benign  event
+    smpSynch               
+    2         218509  84094
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -251.326  999849.011 -1413256  1413253
+    event     4.690    1359.938        0   394368
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -1590.828  6349894.851 -8975377  8975375
+    event     12.410     3598.649        0  1043571
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/SEL-50N.csv rows: 186440
+timestamp type: datetime-string | first: 2035-04-16T19:34:29.250680000Z | last: 2035-04-16T19:35:08.091439000Z
+time span (s): 38.84 | sorted by time: True
+stream_id values: {'9934e215790d7a29': 186440}
+  stream 9934e215790d7a29: median gap 394 us (~2539 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 12.92, min 12.92, max 12.92 | packets per run median 62000
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 4
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120           124440  62000
+  confRev by label:
+label       benign  event
+    confRev                  
+    1342944651  124440  62000
+  smpSynch by label:
+label     benign  event
+    smpSynch               
+    2         124440  62000
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -289.147  999883.883 -1413759  1413757
+    event     3.464     862.485        0   214757
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -1830.951  6350116.400 -8978567  8978565
+    event     10.999     2738.757        0   681945
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/SEL-51.csv rows: 282842
+timestamp type: datetime-string | first: 2035-04-16T19:30:55.252240000Z | last: 2035-04-16T19:31:24.714115000Z
+time span (s): 29.46 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 141421, '9934e215790d7a29': 141421}
+  stream 6f2720696b609d80: median gap 394 us (~2537 pkt/s)
+  stream 9934e215790d7a29: median gap 394 us (~2539 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 6.07, min 6.07, max 6.07 | packets per run median 58315
+  attack share per 10 s bin: min 0.00 max 0.64 | bins with any attack: 1 of 3
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120           112263  29158
+    132           112264  29157
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479  112264  29157
+    1342944651  112263  29158
+  smpSynch by label:
+label     benign  event
+    smpSynch               
+    2         224527  58315
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -181.636  999881.593 -1414002  1414000
+    event     2.165     522.815        0   126252
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -1147.994  6350102.114 -8980113  8980111
+    event      8.594     2075.206        0   501131
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/SEL-59.csv rows: 330917
+timestamp type: datetime-string | first: 2035-04-16T19:43:58.289864000Z | last: 2035-04-16T19:44:32.759955000Z
+time span (s): 34.47 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 165459, '9934e215790d7a29': 165458}
+  stream 6f2720696b609d80: median gap 395 us (~2533 pkt/s)
+  stream 9934e215790d7a29: median gap 394 us (~2537 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 14.25, min 14.25, max 14.25 | packets per run median 136836
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 4
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120            97040  68418
+    132            97041  68418
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479   97041  68418
+    1342944651   97040  68418
+  smpSynch by label:
+label     benign   event
+    smpSynch                
+    2         194081  136836
+  I_a by label:
+             mean         std      min      max
+    label                                      
+    benign -0.338  999879.890 -1413659  1413658
+    event   1.069     395.565        0   146325
+  V_a by label:
+             mean          std      min      max
+    label                                       
+    benign  3.632  6350091.588 -8977937  8977934
+    event   8.067     2984.106        0  1103861
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/Siemens-27.csv rows: 345611
+timestamp type: datetime-string | first: 2035-04-16T20:00:12.341133000Z | last: 2035-04-16T20:00:48.341820000Z
+time span (s): 36.0 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 172806, '9934e215790d7a29': 172805}
+  stream 6f2720696b609d80: median gap 394 us (~2537 pkt/s)
+  stream 9934e215790d7a29: median gap 394 us (~2539 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 14.67, min 14.67, max 14.67 | packets per run median 140856
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 4
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120           102377  70428
+    132           102378  70428
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479  102378  70428
+    1342944651  102377  70428
+  smpSynch by label:
+label     benign   event
+    smpSynch                
+    2         204755  140856
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -229.726  999856.955 -1413101  1413098
+    event     1.164     436.985        0   164004
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -1455.039  6349945.140 -8974392  8974388
+    event      7.394     2775.159        0  1041539
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/Siemens-50N.csv rows: 112450
+timestamp type: datetime-string | first: 2035-04-16T19:55:01.719409000Z | last: 2035-04-16T19:55:25.145736000Z
+time span (s): 23.43 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 112450}
+  stream 6f2720696b609d80: median gap 396 us (~2525 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 8.60, min 8.60, max 8.60 | packets per run median 41299
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 3
+  frame_length by label:
+label         benign  event
+    frame_length               
+    132            71151  41299
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479   71151  41299
+  smpSynch by label:
+label     benign  event
+    smpSynch               
+    2          71151  41299
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -424.242  999921.000 -1414104  1414103
+    event     0.337      68.482        0    13917
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -2688.628  6350352.357 -8980771  8980769
+    event      1.189      241.608        0    49100
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/Siemens-51.csv rows: 272567
+timestamp type: datetime-string | first: 2035-04-16T19:50:08.717495000Z | last: 2035-04-16T19:50:37.109628000Z
+time span (s): 28.39 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 136284, '9934e215790d7a29': 136283}
+  stream 6f2720696b609d80: median gap 395 us (~2533 pkt/s)
+  stream 9934e215790d7a29: median gap 394 us (~2537 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 8.83, min 8.83, max 8.83 | packets per run median 84724
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 3
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120            93921  42362
+    132            93922  42362
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479   93922  42362
+    1342944651   93921  42362
+  smpSynch by label:
+label     benign  event
+    smpSynch               
+    2         187843  84724
+  I_a by label:
+             mean         std      min      max
+    label                                      
+    benign  0.870  999874.765 -1413101  1413098
+    event   1.936     563.445        0   164004
+  V_a by label:
+              mean          std      min      max
+    label                                        
+    benign   8.038  6350057.839 -8974392  8974388
+    event   12.294     3578.360        0  1041567
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/Siemens-51N.csv rows: 119852
+timestamp type: datetime-string | first: 2035-04-16T19:57:37.925833000Z | last: 2035-04-16T19:58:02.894694000Z
+time span (s): 24.97 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 119852}
+  stream 6f2720696b609d80: median gap 396 us (~2525 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 10.85, min 10.85, max 10.85 | packets per run median 52062
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 3
+  frame_length by label:
+label         benign  event
+    frame_length               
+    132            67790  52062
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479   67790  52062
+  smpSynch by label:
+label     benign  event
+    smpSynch               
+    2          67790  52062
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -437.342  999925.761 -1413256  1413253
+    event     3.787     864.190        0   197183
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -2772.187  6350382.280 -8975377  8975375
+    event     20.045     4573.636        0  1043571
+  rows sharing (stream, smpCnt, time): 0
+==============================================================================
+event/SV/csv/Siemens-59.csv rows: 333749
+timestamp type: datetime-string | first: 2035-04-16T20:02:44.790510000Z | last: 2035-04-16T20:03:19.555726000Z
+time span (s): 34.77 | sorted by time: True
+stream_id values: {'6f2720696b609d80': 166875, '9934e215790d7a29': 166874}
+  stream 6f2720696b609d80: median gap 395 us (~2533 pkt/s)
+  stream 9934e215790d7a29: median gap 394 us (~2537 pkt/s)
+  event: 1 contiguous runs in file order | duration s: median 13.82, min 13.82, max 13.82 | packets per run median 132664
+  attack share per 10 s bin: min 0.00 max 1.00 | bins with any attack: 2 of 4
+  frame_length by label:
+label         benign  event
+    frame_length               
+    120           100542  66332
+    132           100543  66332
+  confRev by label:
+label       benign  event
+    confRev                  
+    1327016479  100543  66332
+    1342944651  100542  66332
+  smpSynch by label:
+label     benign   event
+    smpSynch                
+    2         201085  132664
+  I_a by label:
+               mean         std      min      max
+    label                                        
+    benign -160.522  999883.159 -1413993  1413991
+    event     0.970     353.202        0   128647
+  V_a by label:
+                mean          std      min      max
+    label                                          
+    benign -1013.257  6350112.625 -8980063  8980061
+    event      6.159     2243.163        0   817029
+  rows sharing (stream, smpCnt, time): 0

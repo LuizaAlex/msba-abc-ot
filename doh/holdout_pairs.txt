@@ -1,0 +1,6 @@
+firefox,iodine
+chrome,dnscat2
+firefox,dns2tcp
+chrome,iodine
+firefox,dnscat2
+chrome,dns2tcp

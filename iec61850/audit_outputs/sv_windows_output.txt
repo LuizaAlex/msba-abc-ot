@@ -1,0 +1,48 @@
+SV_DoS_SV.csv: 3580 windows, positives 1420
+SV_Voltage_Current_SV.csv: 2374 windows, positives 214
+SV_smpSynch_SV.csv: 2358 windows, positives 706
+SV_Replay_SV.csv: 2132 windows, positives 1050
+SEL-27.csv: 616 windows, positives 0
+SEL-50.csv: 632 windows, positives 0
+SEL-50N.csv: 389 windows, positives 0
+SEL-51.csv: 590 windows, positives 0
+SEL-59.csv: 690 windows, positives 0
+Siemens-27.csv: 720 windows, positives 0
+Siemens-50N.csv: 235 windows, positives 0
+Siemens-51.csv: 568 windows, positives 0
+Siemens-51N.csv: 250 windows, positives 0
+Siemens-59.csv: 696 windows, positives 0
+
+==== SUMMARY ====
+windows: 15830 | positives: 3390 (21.4%) | features: 23 (+n_req)
+                            windows
+cat                                
+Attack-DoS                     1420
+Attack-FDI-Voltage-Current      214
+Attack-FDI-smpSynch             706
+Attack-Replay                  1050
+benign                        10570
+event                          1870
+blocks: 89 | blocks with an attack window: 21
+cat
+Attack-DoS                    8
+Attack-FDI-Voltage-Current    2
+Attack-FDI-smpSynch           4
+Attack-Replay                 7
+attack episodes per file (gap > 5 windows starts a new one): {'SV_DoS_SV': 1, 'SV_Replay_SV': 1, 'SV_Voltage_Current_SV': 1, 'SV_smpSynch_SV': 1}
+
+==== single-feature separability, attack (1) vs everything else (0) ====
+  dt_std           AUC 0.999
+  I_b_mad          AUC 0.997
+  I_a_mad          AUC 0.997
+  I_c_mad          AUC 0.997
+  n_req            AUC 0.997
+  jump_frac        AUC 0.996
+  dt_mean          AUC 0.996
+  V_c_mad          AUC 0.996
+  V_b_mad          AUC 0.996
+  V_a_mad          AUC 0.996
+
+==== capture-identity probe on BENIGN windows (can a model name the file?) ====
+  files: 14 | accuracy 0.656 | chance ~0.071
+  (held-out blocks; high accuracy means benign traffic differs between captures)

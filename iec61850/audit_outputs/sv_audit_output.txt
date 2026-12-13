@@ -1,0 +1,159 @@
+COLUMNS (first file): ['packet_index', 'timestamp', 'stream_id', 'src_mac', 'dst_mac', 'frame_length', 'ethertype', 'appid', 'svID', 'smpCnt', 'confRev', 'smpSynch', 'I_a', 'I_b', 'I_c', 'I_n', 'V_a', 'V_b', 'V_c', 'V_n', 'label']
+label-like columns: ['ethertype', 'label'] | time column: timestamp 
+
+==============================================================================
+attack/DoS/SV/SV_DoS_SV.csv | rows: 2847752
+   ethertype = 0x88ba: 2847752
+   label = benign: 2150265
+   label = Attack-DoS: 697487
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 332639 of 2847752
+==============================================================================
+attack/FDI_Voltage_Current/SV/SV_Voltage_Current_SV.csv | rows: 1294808
+   ethertype = 0x88ba: 1294808
+   label = benign: 1187110
+   label = Attack-FDI-Voltage-Current: 107698
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 45333 of 1294808
+==============================================================================
+attack/FDI_smpSynch/SV/SV_smpSynch_SV.csv | rows: 1469260
+   ethertype = 0x88ba: 1469260
+   label = benign: 1131566
+   label = Attack-FDI-smpSynch: 337694
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 136281 of 1469260
+==============================================================================
+attack/Replay/SV/SV_Replay_SV.csv | rows: 1526336
+   ethertype = 0x88ba: 1526336
+   label = benign: 1023219
+   label = Attack-Replay: 503117
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 190789 of 1526336
+==============================================================================
+event/SV/csv/SEL-27.csv | rows: 295347
+   ethertype = 0x88ba: 295347
+   label = benign: 196889
+   label = event: 98458
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 0 of 295347
+==============================================================================
+event/SV/csv/SEL-50.csv | rows: 302603
+   ethertype = 0x88ba: 302603
+   label = benign: 218509
+   label = event: 84094
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 0 of 302603
+==============================================================================
+event/SV/csv/SEL-50N.csv | rows: 186440
+   ethertype = 0x88ba: 186440
+   label = benign: 124440
+   label = event: 62000
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 1 ['01:0c:cd:04:00:22']
+   distinct appid: 1 ['cc63']
+   distinct svID: 1 ['nT94']
+   smpCnt non-wrap backward steps: 0 of 186440
+==============================================================================
+event/SV/csv/SEL-51.csv | rows: 282842
+   ethertype = 0x88ba: 282842
+   label = benign: 224527
+   label = event: 58315
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 0 of 282842
+==============================================================================
+event/SV/csv/SEL-59.csv | rows: 330917
+   ethertype = 0x88ba: 330917
+   label = benign: 194081
+   label = event: 136836
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 0 of 330917
+==============================================================================
+event/SV/csv/Siemens-27.csv | rows: 345611
+   ethertype = 0x88ba: 345611
+   label = benign: 204755
+   label = event: 140856
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 0 of 345611
+==============================================================================
+event/SV/csv/Siemens-50N.csv | rows: 112450
+   ethertype = 0x88ba: 112450
+   label = benign: 71151
+   label = event: 41299
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 1 ['01:0c:cd:04:00:21']
+   distinct appid: 1 ['1df9']
+   distinct svID: 1 ['PuZE9CsielisZ9Ke']
+   smpCnt non-wrap backward steps: 0 of 112450
+==============================================================================
+event/SV/csv/Siemens-51.csv | rows: 272567
+   ethertype = 0x88ba: 272567
+   label = benign: 187843
+   label = event: 84724
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 0 of 272567
+==============================================================================
+event/SV/csv/Siemens-51N.csv | rows: 119852
+   ethertype = 0x88ba: 119852
+   label = benign: 67790
+   label = event: 52062
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 1 ['01:0c:cd:04:00:21']
+   distinct appid: 1 ['1df9']
+   distinct svID: 1 ['PuZE9CsielisZ9Ke']
+   smpCnt non-wrap backward steps: 0 of 119852
+==============================================================================
+event/SV/csv/Siemens-59.csv | rows: 333749
+   ethertype = 0x88ba: 333749
+   label = benign: 201085
+   label = event: 132664
+   distinct src_mac: 1 ['20:b7:c0:bf:66:f2']
+   distinct dst_mac: 2 ['01:0c:cd:04:00:21', '01:0c:cd:04:00:22']
+   distinct appid: 2 ['1df9', 'cc63']
+   distinct svID: 2 ['PuZE9CsielisZ9Ke', 'nT94']
+   smpCnt non-wrap backward steps: 0 of 333749
+
+==============================================================================
+IDENTITY VALUES BY FILE (values seen in only one file would let a model name the file)
+  src_mac: 1 distinct, 0 appear in exactly one file
+      20:b7:c0:bf:66:f2 -> 14 files
+  dst_mac: 2 distinct, 0 appear in exactly one file
+      01:0c:cd:04:00:22 -> 12 files
+      01:0c:cd:04:00:21 -> 13 files
+  appid: 2 distinct, 0 appear in exactly one file
+      1df9 -> 13 files
+      cc63 -> 12 files
+  svID: 2 distinct, 0 appear in exactly one file
+      PuZE9CsielisZ9Ke -> 13 files
+      nT94 -> 12 files
+
+FILES: 14 | total rows: 9720534

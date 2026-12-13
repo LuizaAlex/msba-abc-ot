@@ -1,0 +1,107 @@
+# =====================================================================
+# msba-abc-ot .gitignore
+# Rule of thumb: source code, docs and hash manifests are tracked;
+# datasets, results, environments, IDE files and anything secret are not.
+# =====================================================================
+
+# --- Datasets (never upload them; they are public but large and licensed by their authors) ---
+# Download them from the official pages listed in README.md; only the SHA-256 manifests are tracked.
+datasets/*
+!datasets/.gitkeep
+!datasets/MANIFEST.sha256
+!datasets/MANIFEST_*.sha256
+datasets/*.tmp
+raw/
+processed/
+data/raw/
+data/processed/
+docs/datasets/*
+!docs/datasets/.gitkeep
+
+# --- Regenerated experiment outputs (windows.csv benchmarks, run_*.json, summaries) ---
+results/*
+!results/.gitkeep
+cache/
+data_cache/
+
+# --- Raw data and archive formats, wherever they sit ---
+*.pcap
+*.pcapng
+*.cap
+*.csv
+*.zip
+*.tar
+*.tar.gz
+*.tar.xz
+*.tgz
+*.7z
+*.rar
+*.gz
+*.xz
+*.parquet
+*.feather
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+
+# --- Secrets and credentials ---
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+id_rsa*
+id_ed25519*
+*.secret
+credentials*
+secrets*
+.netrc
+.aws/
+.ssh/
+.gnupg/
+.kube/
+service-account*.json
+
+# --- Python environments and caches ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# --- IDE, OS and assistant files ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.claude/
+.cursor/
+
+# --- Manuscript and review material (not part of the code release) ---
+manuscript/
+paper/
+reviews/
+submission/
+*.docx
+*.xlsx
+
+# --- Temporary files and logs ---
+*.tmp
+*.bak
+*.swp
+*~
+*.log
+nohup.out
+caffeinate.out
