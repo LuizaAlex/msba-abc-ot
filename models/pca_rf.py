@@ -1,7 +1,6 @@
 # models/pca_rf.py
 # Scope: the classifier used by every strategy. StandardScaler -> PCA(n_components) -> RandomForest (300 trees, balanced class weights).
 # Provides the class probabilities p_ik (predict_proba) and the Shannon entropy u_i = -sum_k p_ik ln p_ik used as the uncertainty term.
-# Note: uncertainty_entropy is defined twice; the second (binary or multiclass) definition overrides the first, which is kept only for history.
 import numpy as np
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
@@ -25,15 +24,6 @@ def make_pca_rf_model(n_components: int, seed: int) -> Pipeline:
             class_weight="balanced"
         )),
     ])
-
-def predict_vuln_proba(model: Pipeline, X: np.ndarray) -> np.ndarray:
-    """Return probability of vulnerable class (class=1) for each node."""
-    return model.predict_proba(X)[:, 1]
-
-def uncertainty_entropy(p: np.ndarray) -> np.ndarray:
-    """Binary entropy uncertainty measure: high near p=0.5, low near 0 or 1."""
-    eps = 1e-9
-    return -(p * np.log(p + eps) + (1 - p) * np.log(1 - p + eps))
 
 def uncertainty_entropy(proba: np.ndarray) -> np.ndarray:
     """

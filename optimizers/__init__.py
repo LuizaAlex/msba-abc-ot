@@ -1,1 +1,1 @@
-# optimizers: the batch fitness function and the original ABC selector. Package marker.
+# optimizers: the batch fitness function F(S). Package marker.

@@ -1,1 +1,1 @@
-# data: legacy dataset loaders and a synthetic simulator. The standard protocol does not use them (it reads windows.csv built by the dataset scripts). Package marker.
+# data: the World container and its factory used by the runner. Package marker.

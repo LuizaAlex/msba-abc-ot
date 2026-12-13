@@ -11,15 +11,14 @@ Differences from the submitted pipeline (all deliberate, document them in the pa
   * Selectors come from v56/selectors.py (speed fix, last-iteration fix, X_norm indexing fix).
   * Curves start at the seed point, so AUC covers the whole inspected range.
 
-Note: `--datasets` names ciciov2024 / cicmalanal2017 / dohbrw2020 use the legacy loaders in data/ (paths in config.py); `modbus2023` (flows) was
-not carried over to this repository. All reported results use `--datasets modbuswin --modbus-csv <windows.csv>` (see PROTOCOL.md and README.md).
+Every reported result uses the generic window loader: `--datasets modbuswin --modbus-csv <windows.csv>` (the benchmark files written by the
+dataset builders, see README.md and PROTOCOL.md). The `synthetic` dataset exists for --self-test only.
 
 Usage (from the project root):
   python -m v56.run_v56 --self-test
-  python -m v56.run_v56 --datasets ciciov2024 --runs 2        # check
-  python -m v56.run_v56 --datasets ciciov2024 dohbrw2020 cicmalanal2017 --runs 15
-  python -m v56.run_v56 --summarize-only --datasets ciciov2024
-  python -m v56.run_v56 --datasets cicmalanal2017 --pool-size 20000 --attack-fraction 0.10 --out results/v56_f10
+  python -m v56.run_v56 --datasets modbuswin --modbus-csv results/modbus_cs_windows/windows.csv --group-split \\
+         --pool-size 5000 --runs 15 --seed-attacks 3 --constant-cost --out results/mbcs_nat
+  python -m v56.run_v56 --summarize-only --datasets modbuswin --out results/mbcs_nat
 """
 from __future__ import annotations
 import argparse, itertools, json, re, sys, time
@@ -88,30 +87,13 @@ def load_dataset(name, args):
     if cache.exists():
         z = np.load(cache)
         return z['X'], z['y'], z['c']
-    import config
-    if name == 'synthetic':
+    if name == 'synthetic':                      # used by --self-test only
         r = np.random.default_rng(0)
         y = r.choice(6, 4000, p=[.6, .2, .1, .04, .03, .03])
         X = r.normal(size=(4000, 8)) + y[:, None] * 0.7
         c = 1 + r.random(4000)
-    elif name == 'ciciov2024':
-        from data.ciciov2024_loader import load_decimal_csvs
-        X, y, c = load_decimal_csvs([Path(p) for p in config.CICIOV_DECIMAL_FILES], label_mode='multiclass',
-                                    sample_per_class=args.sample_per_class, random_state=2026)
-    elif name == 'cicmalanal2017':
-        from data.cicmalanal2017_loader import load_cicmalanal2017
-        X, y, c = load_cicmalanal2017(config.CICMALANAL2017_CSV)
-    elif name == 'dohbrw2020':
-        from data.dohbrw2020_loader import load_dohbrw2020
-        X, y, c = load_dohbrw2020(config.DOHBRW2020_CSV)
-    elif name == 'modbuswin':
-        X, y, c = load_modbus_windows(args)
-    elif name == 'modbus2023':
-        from data.cicmodbus2023_loader import load_modbus2023_flows
-        X, y, c = load_modbus2023_flows(Path(config.MODBUS2023_FLOWS_CSV),
-                                        sample_per_class=config.MODBUS2023_SAMPLE_PER_CLASS, random_state=0)
     else:
-        raise ValueError(name)
+        raise ValueError(f"unknown dataset '{name}': use --datasets modbuswin --modbus-csv <windows.csv>")
     y = np.asarray(y, dtype=int)
     dedupe_info = None
     if dd:
@@ -552,7 +534,7 @@ def self_test(args):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--datasets', nargs='+', default=['ciciov2024'])
+    ap.add_argument('--datasets', nargs='+', default=['modbuswin'])
     ap.add_argument('--strategies', nargs='+', default=list(STRATS))
     ap.add_argument('--refs', nargs='+', default=None,
                     help='compare every strategy only against these (default: all pairs)')

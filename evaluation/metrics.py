@@ -10,11 +10,3 @@ def area_under_curve(x, y):
     if len(x) < 2:
         return 0.0
     return np.trapezoid(y, x)
-
-def summary(history):
-    return {
-        "total_vulns": history["total_vulns"],
-        "total_cost": history["total_cost"],
-        "total_scans": history["total_scans"],
-        "auc_vulns_vs_cost": area_under_curve(history["cost_curve"], history["vulns_curve"]),
-    }

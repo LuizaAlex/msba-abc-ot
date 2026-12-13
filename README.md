@@ -4,6 +4,8 @@ Code, benchmark builders and experiment scripts for **MSBA-ABC**, a hybrid Artif
 
 
 
+> **Datasets.** The datasets used here are not ours and are not included in this repository. They belong to the Canadian Institute for Cybersecurity (University of New Brunswick) and their original authors; see [Dataset ownership and attribution](#dataset-ownership-and-attribution).
+
 > **Names.** The method is called **MSBA-ABC** in the paper. In the code its identifier is `bams_abc` (functions `bams_abc_select_batch`, settings dict `BAMS`, result files `run_bams_abc_<seed>.json`); both names refer to the same method. Variants used in ablations: `bams_rg<N>` = greedy share N %, `bams_rf<N>` = forensic-anchor share N %, `bams_i<N>` = N ABC iterations.
 
 ## Contents
@@ -16,7 +18,7 @@ Code, benchmark builders and experiment scripts for **MSBA-ABC**, a hybrid Artif
 7. [Analysis scripts and outputs](#7-analysis-scripts-and-outputs)
 8. [Protocol, caveats and limits](#8-protocol-caveats-and-limits)
 9. [Documentation index](#9-documentation-index)
-10. [Citation, license, contact](#10-citation-license-contact)
+10. [Citation and license](#10-citation-and-license)
 
 ---
 
@@ -76,7 +78,7 @@ Bold: MSBA-ABC ahead with Holm-adjusted p < 0.05. Findings that hold across data
 v56/                 experiment runner (run_v56.py) and the ABC, GA and MSBA-ABC selectors (selectors.py)
 models/              PCA + random-forest scorer and entropy
 strategies/          Random and Greedy baselines
-optimizers/          batch fitness F(S) and the reference ABC selector
+optimizers/          batch fitness F(S) shared by ABC, GA and MSBA-ABC
 evaluation/          discovery AUC, confirmed coverage, evidence balance
 analysis/            result tables (paper_tables, ablation_table, sweep_table, forensic_table, type_recall),
                      capture_probe (leakage probe), latency_bench (single-decision latency)
@@ -85,8 +87,7 @@ modbus/              CIC Modbus 2023 (compromised SCADA): pcap audit, window bui
 doh/                 DoHBrw-2020: builder (with capture tracing), probes, run scripts
 ciciov/              CIC-IoV 2024: audit, builder, run scripts (forensics, gamma/lambda, greedy-share window)
 cicmal/              CICMalAnal2017: audit, sampling, flow and 60 s window builders, run scripts
-data/                legacy loaders and a synthetic simulator (not used by the reported results)
-legacy/              exploratory scripts from the first project, kept for provenance (see legacy/README.md)
+data/                the World container (hidden labels, scan mask) and its factory used by the runner
 docs/                per-dataset write-ups, results summary, runtime, documentation index
 datasets/            hash manifests only (SHA-256); the data themselves are NOT in the repository
 results/             regenerated outputs (git-ignored)
@@ -113,7 +114,17 @@ On macOS, prefix long runs with `caffeinate` to keep the machine awake. All run 
 
 ## 5. Datasets: where to get them
 
-The datasets are public, large and licensed by their authors, so they are **not** distributed here (they are git-ignored). Download each one from the official page of the Canadian Institute for Cybersecurity (CIC, University of New Brunswick), follow the download link on that page, and place it under `datasets/` exactly as below. Please cite the dataset authors when you use them (the citation is given on each page).
+### Dataset ownership and attribution
+
+All five datasets were created and published by the Canadian Institute for Cybersecurity (CIC), University of New Brunswick, and their original authors. **We do not own, host or redistribute them**, and we claim no rights over them. They remain subject to the terms stated on their official pages.
+
+* This repository contains only our own code and SHA-256 lists of the files we used, so that you can check that your download is identical. It contains no dataset files, no packet captures and no raw or derived data tables; `datasets/` and `results/` are git-ignored.
+* The benchmark files built by the scripts (`windows.csv`) are derived from the datasets. They are created on your machine and are not published here.
+* If you use a dataset, please cite its authors; the citation is given on each official page.
+
+### Where to download
+
+Download each dataset from the official CIC page below, follow the download link on that page, and place it under `datasets/` exactly as shown.
 
 | Dataset | Official page | Folder expected by the scripts | What is used |
 |---|---|---|---|
@@ -225,7 +236,7 @@ Each run writes `results/<run>/modbuswin/run_<strategy>_<seed>.json` (curves, at
 * **Dataset audits come first.** Every dataset has an audit (provenance of labels, duplicates, capture identification, leakage probes). Findings that shaped the benchmarks: the CIC Modbus 2023 label is derived from the attack logs (never from the pcap file); DoHBrw-2020 class follows the capture, so leave-capture-out is primary and the natural 92.7 % malicious prevalence is saturated and not used as evidence; CIC-IoV 2024 is trivially separable by the CAN ID (supplementary); CICMalAnal2017 is almost uninformative on single flows, so 60 s windows are used.
 * **Post-hoc choices** are marked as such: the greedy share of 80 % and the 60 s window were chosen after seeing results (the share was confirmed on fresh seeds).
 * **Easy benchmarks.** IEC 61850, CIC Modbus 2023 and CIC-IoV 2024 are easy for the classifier, so the comparisons measure discovery speed, not detection accuracy. Costs in the $\gamma$ study are synthetic. Timings come from one laptop (MacBook Air M1).
-* `config.py` and `data/` come from the first prototype; the reported results do not use them (see the header of each file).
+* `config.py` holds the four settings the runner reads for multiclass runs: every strategy then ranks by the B3 score $s_i = \alpha(1 - p_{i0}) + \delta \sum_{k \in \text{unseen}} p_{ik}$ with $\alpha = 1$, $\delta = 2$ (`FORENSICS_MODE = "b3"`). Binary runs use the attack probability.
 
 ## 9. Documentation index
 
@@ -235,8 +246,8 @@ Each run writes `results/<run>/modbuswin/run_<strategy>_<seed>.json` (curves, at
 * [`docs/RUNTIME.md`](docs/RUNTIME.md): stage-resolved run times and single-decision latency.
 * [`docs/DOCS_INDEX.md`](docs/DOCS_INDEX.md): links to the longer write-ups kept outside the repository.
 
-## 10. Citation, license, contact
+## 10. Citation and license
 
-If you use this code, please cite the dataset papers listed on the CIC pages above.
+If you use these datasets, please cite the dataset papers listed on the CIC pages above.
 
 
