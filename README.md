@@ -48,19 +48,19 @@ The greedy share $\rho_{\mathrm g}$ acts as a yield control: larger values appro
 
 ## 2. Main results
 
-Discovery AUC of MSBA-ABC minus each other strategy, paired over 15 seeds (positive means MSBA-ABC is ahead). Full tables, confidence intervals, Holm p-values and all settings are in [`docs/RESULTS_SUMMARY.md`](docs/RESULTS_SUMMARY.md) and the per-dataset documents.
+Discovery AUC of MSBA-ABC minus conventional ABC, Random and GA, paired over 15 seeds (positive means MSBA-ABC is ahead). Full tables, confidence intervals, Holm p-values and all settings are in [`docs/RESULTS_SUMMARY.md`](docs/RESULTS_SUMMARY.md) and the per-dataset documents.
 
-| Dataset and setting | vs ABC | vs Random | vs GA | 
-|---|---|---|---|---|
-| IEC 61850 SV, natural | **+19,387** | **+38,188** | -14,828 | 
-| IEC 61850 SV, 5 % attacks | **+24,064** | **+33,138** | near tie (-690) | 
-| CIC Modbus 2023, natural | **+12,468** | **+16,102** | **+5,192** | 
-| CIC Modbus 2023, 5 % attacks | **+23,950** | **+32,552** | tie (-395) | 
-| DoHBrw-2020, leave-capture-out, 5 % | **+17,938** | **+23,272** | **+4,238** | 
+| Dataset and setting | vs ABC | vs Random | vs GA |
+| --- | --- | --- | --- |
+| IEC 61850 SV, natural | **+19,387** | **+38,188** | -14,828 |
+| IEC 61850 SV, 5 % attacks | **+24,064** | **+33,138** | near tie (-690) |
+| CIC Modbus 2023, natural | **+12,468** | **+16,102** | **+5,192** |
+| CIC Modbus 2023, 5 % attacks | **+23,950** | **+32,552** | tie (-395) |
+| DoHBrw-2020, leave-capture-out, 5 % | **+17,938** | **+23,272** | **+4,238** |
 | CIC-IoV 2024, natural | **+22,172** | **+34,942** | -8,894 |
-| CIC-IoV 2024, 5 % attacks | **+24,112** | **+31,090** | **+3,497** | 
-| CICMalAnal2017, 60 s windows, 5 % | +1,595 (Holm 0.063) | **+1,706** | +182 (tie) | 
-| CICMalAnal2017, 60 s windows, natural | **+7,020** | **+11,330** | +1,407 (n.s.) | 
+| CIC-IoV 2024, 5 % attacks | **+24,112** | **+31,090** | **+3,497** |
+| CICMalAnal2017, 60 s windows, 5 % | +1,595 (Holm 0.063) | **+1,706** | +182 (tie) |
+| CICMalAnal2017, 60 s windows, natural | **+7,020** | **+11,330** | +1,407 (n.s.) |
 
 Bold: MSBA-ABC ahead with Holm-adjusted p < 0.05. Findings that hold across datasets:
 
