@@ -1,8 +1,8 @@
 # MSBA-ABC: budgeted prioritization of samples for OT security analysis
 
-Code, benchmark builders and experiment scripts for **MSBA-ABC**, a hybrid Artificial Bee Colony (ABC) selector that decides which recorded network samples an analyst should inspect first when only a limited number can be inspected. The repository accompanies a manuscript under review at *Applied Soft Computing*. It rebuilds every benchmark from the official dataset downloads and re-tests all strategies under one protocol (15 paired seeds, identical budget), so every number in the paper can be regenerated.
+Code, benchmark builders and experiment scripts for **MSBA-ABC**, a hybrid Artificial Bee Colony (ABC) selector that decides which recorded network samples an analyst should inspect first when only a limited number can be inspected. It rebuilds every benchmark from the official dataset downloads and re-tests all strategies under one protocol (15 paired seeds, identical budget), so every number in the paper can be regenerated.
 
-MSBA-ABC prioritizes recorded samples; it is **not** an intrusion detector, and nothing here supports a claim about real-time detection or prevention.
+
 
 > **Names.** The method is called **MSBA-ABC** in the paper. In the code its identifier is `bams_abc` (functions `bams_abc_select_batch`, settings dict `BAMS`, result files `run_bams_abc_<seed>.json`); both names refer to the same method. Variants used in ablations: `bams_rg<N>` = greedy share N %, `bams_rf<N>` = forensic-anchor share N %, `bams_i<N>` = N ABC iterations.
 
