@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "MSBA-ABC: budgeted prioritization of samples for OT security analysis"
+abstract: >-
+  Code, benchmark builders and experiment scripts for MSBA-ABC, a hybrid
+  Artificial Bee Colony (ABC) selector that decides which recorded network
+  samples an analyst should inspect first under a limited inspection budget.
+  The datasets are not included; they belong to the Canadian Institute for
+  Cybersecurity, University of New Brunswick.
+version: 2.0.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/LuizaAlex/msba-abc-ot"
+authors:
+  - family-names: Pricop
+    given-names: Emil
+    affiliation: "Petroleum-Gas University of Ploiești"
+  - family-names: Poteca
+    given-names: Luiza-Alexandra
+    affiliation: "Petroleum-Gas University of Ploiești"
+  - family-names: Oprea
+    given-names: Mihaela
+    affiliation: "Petroleum-Gas University of Ploiești"
+keywords:
+  - artificial bee colony
+  - operational technology
+  - industrial control systems security
+  - sample prioritization
+  - active learning
+  - batch selection
