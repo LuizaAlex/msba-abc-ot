@@ -11,16 +11,9 @@ version: 2.0.0
 date-released: 2026-12-13
 license: MIT
 repository-code: "https://github.com/LuizaAlex/msba-abc-ot"
-authors:
-  - family-names: Pricop
-    given-names: Emil
-    affiliation: "Petroleum-Gas University of Ploiești"
-  - family-names: Poteca
-    given-names: Luiza-Alexandra
-    affiliation: "Petroleum-Gas University of Ploiești"
-  - family-names: Oprea
-    given-names: Mihaela
-    affiliation: "Petroleum-Gas University of Ploiești"
+
+  
+
 keywords:
   - artificial bee colony
   - operational technology
