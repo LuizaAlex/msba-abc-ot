@@ -180,7 +180,7 @@ bash modbus/run_window_check.sh       # confirmation of the greedy-share 80 % co
 ```
 `modbus/modbus_pcap_audit.py` is the optional pcap and clock audit (see its header for usage).
 
-### DoHBrw-2020 (layer 2, leave-capture-out)
+### DoHBrw-2020 (layer 2)
 ```bash
 python3 doh/doh_build.py datasets/CIC-DoHBrw2020      # writes results/doh_bench and results/doh_bench_byepoch
 bash doh/run_doh.sh                                   # leave-capture-out (primary) and row split
